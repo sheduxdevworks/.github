@@ -40,6 +40,7 @@ Hi, I'm **Deniz**, a full stack developer and co-founder of TurkishPvP LLC. I ha
 
 ## Client reviews
 
+<!-- reviews:start -->
 ★★★★★
 > Yesterday I posted that players couldn't join my server, expecting people to ask for payment or ignore it. Instead, Sheduxdev offered to help for free, even though he had already made something for me and wasn't expecting anything in return.
 > 
@@ -86,6 +87,7 @@ Hi, I'm **Deniz**, a full stack developer and co-founder of TurkishPvP LLC. I ha
 **Aly**, BUP, Web development ([review](https://shedux.dev/reviews/1))
 
 [All reviews](https://shedux.dev/reviews)
+<!-- reviews:end -->
 
 ## Your first order is free
 
