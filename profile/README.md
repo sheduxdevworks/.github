@@ -23,4 +23,5 @@ Open a ticket, tell me what you need and we agree on scope and timeline before a
 
 ## Find me
 
+- Website https://shedux.dev
 - Discord https://discord.gg/n3eGPE9pbn
