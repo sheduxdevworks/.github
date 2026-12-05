@@ -15,7 +15,77 @@ Hi, I'm **Deniz**, a full stack developer and co-founder of TurkishPvP LLC. I ha
 
 ## Worked with
 
-rtrix.eu, baso.network, sonoyuncu.network, mc-kingdom.net, setkimkimya.com, mustpvp.pl, oculeth.com, refinedev.org, mc-forum, ZenitMC, Rabels MC, Oyunlayici, Anksoft, Tarık Pasha, Taklaking and Egoistpati
+- **Melonya Network** | Helped with development
+- **DawnSMP** | Store Theme
+- **RiftFall** | Store Theme
+- **LostPvP** | Ticket Discord Bot
+- **NorthShift** | Service Provider Website
+- **4aly** | Service Provider Website
+- **Rtrix** | Developer
+- **Baso Network** | Developer
+- **SonOyuncu Network** | Helping develop their new Bed Wars update
+- **MC Kingdom** | Store Theme
+- **Setkim Kimya** | Their Website
+- **MustPvP** | Developer
+- **Oculeth** | Support Staff
+- **Refine** | Manager & Developer
+- **MC Forum** | Web & Backend Development
+- **ZenitMC** | Developer
+- **Rabels MC** | Developer
+- **Oyunlayici** | Support Staff
+- **Anksoft** | Support Staff
+- **Tarık Pasha** | I made his website
+- **Taklaking** | Developer
+- **Egoistpati** | Developer
+
+## Client reviews
+
+★★★★★
+> Yesterday I posted that players couldn't join my server, expecting people to ask for payment or ignore it. Instead, Sheduxdev offered to help for free, even though he had already made something for me and wasn't expecting anything in return.
+> 
+> I sent him my logs, and he spotted a trojan hidden inside a cracked plugin I didn't even realize was cracked. Over 6+ hours of his own time, he helped me remove the trojan, fixed other bugs he found, and even built me a brand new plugin that does the same thing 100x better, all without asking for a dime.
+> 
+> I had tried fixing things myself beforehand and made a mess of it, so having someone so patient, friendly, and genuinely understanding show up every time I pinged him felt like a miracle. His talent, both with development and websites, and his kindness make him a true gem in the Minecraft and dev community. 10,000/5 easily, I definitely recommend Sheduxdev.
+
+**clarx**, DawnSMP, Other or support ([review](https://shedux.dev/reviews/11))
+
+★★★★★
+> Great people to work with, fast delivery, overall great product and experience
+
+**Panduh**, BonkMC, Discord bots ([review](https://shedux.dev/reviews/12))
+
+★★★★★
+> 10/10 good
+
+**! .Zyrox&lt;3**, Zyrox, Web development ([review](https://shedux.dev/reviews/9))
+
+★★★★★
+> Literally the bot he built is out of my expectations. It has much more features than I thought of and has performed an outstanding work.
+> I would literally prefer this may, hats off to his development skills
+
+**𝐆𝐎𝐋𝐔𝐆𝐀𝐌𝐄𝐑!!**, LostPvP, Discord bots ([review](https://shedux.dev/reviews/7))
+
+★★★★★
+> They built the store for my server &amp; honestly the result exceeded my expectations ngl the design looks absolutely amazing easily better than a lot of store templates out there... they delivered it quickly without compromising on quality and the final result looks incredibly clean and professional...highly recommend this studio..! :3
+
+**duckcrits**, RiftFall, Store themes ([review](https://shedux.dev/reviews/6))
+
+★★★★★
+> Amazing guy 20/10
+
+**clarx**, DawnSMP, Web development ([review](https://shedux.dev/reviews/4))
+
+★★★★★
+> Really happy with how the website turned out. Clean, modern design and overall amazing quality. Definitely recommend his services to anyone looking for a professional and good quality website.
+
+**Niilo**, NorthShift, Web development ([review](https://shedux.dev/reviews/2))
+
+★★★★★
+> Super fast and very understandable, did the edits I needed quickly. Will come again if I need something in the future.
+
+**Aly**, BUP, Web development ([review](https://shedux.dev/reviews/1))
+
+[All reviews](https://shedux.dev/reviews)
 
 ## Your first order is free
 
