@@ -42,6 +42,11 @@ Hi, I'm **Deniz**, a full stack developer and co-founder of TurkishPvP LLC. I ha
 
 <!-- reviews:start -->
 ★★★★★
+> Good service and quick/great
+
+**Riyad**, Shore smp awards, Web development ([review](https://shedux.dev/reviews/14))
+
+★★★★★
 > Yesterday I posted that players couldn't join my server, expecting people to ask for payment or ignore it. Instead, Sheduxdev offered to help for free, even though he had already made something for me and wasn't expecting anything in return.
 > 
 > I sent him my logs, and he spotted a trojan hidden inside a cracked plugin I didn't even realize was cracked. Over 6+ hours of his own time, he helped me remove the trojan, fixed other bugs he found, and even built me a brand new plugin that does the same thing 100x better, all without asking for a dime.
