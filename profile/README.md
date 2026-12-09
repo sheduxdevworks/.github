@@ -42,6 +42,28 @@ Hi, I'm **Deniz**, a full stack developer and co-founder of TurkishPvP LLC. I ha
 
 <!-- reviews:start -->
 ★★★★★
+> great experience working with sheduxdev. communication was smooth, he was helpful throughout the process, and the final design turned out really nice. he was also kind enough to provide both the theme files and source code. really appreciate his work and would definitely recommend him!
+
+**k4zen**, TundraMC, Store themes ([review](https://shedux.dev/reviews/18))
+
+★★★★★
+> My server queue UI was broken and messy, and sheduxdev fixed it and cleaned up everything around it. Beyond that one feature, they helped me improve MineVia a lot. Their work made the server noticeably better for players, and they were quick and easy to work with throughout.
+
+**Rohit**, Minevia.com, Plugin development ([review](https://shedux.dev/reviews/17))
+
+★★★★★
+> testqeqwee
+
+**sheduxdev**, Other or support ([review](https://shedux.dev/reviews/16))
+
+★★★★★
+> I had some minor issues with Pelican panel, and I jokingly showed them to shedux. However, he immediately offered his help and even implemented some crucial security fixes that I had overlooked when deploying the panel.
+> 
+> Definitely great service from shedux, really takes your project to the next level. 🫡
+
+**Nolkik**, Rtrix.eu, System administration ([review](https://shedux.dev/reviews/15))
+
+★★★★★
 > Good service and quick/great
 
 **Riyad**, Shore smp awards, Web development ([review](https://shedux.dev/reviews/14))
