@@ -52,11 +52,6 @@ Hi, I'm **Deniz**, a full stack developer and co-founder of TurkishPvP LLC. I ha
 **Rohit**, Minevia.com, Plugin development ([review](https://shedux.dev/reviews/17))
 
 ★★★★★
-> testqeqwee
-
-**sheduxdev**, Other or support ([review](https://shedux.dev/reviews/16))
-
-★★★★★
 > I had some minor issues with Pelican panel, and I jokingly showed them to shedux. However, he immediately offered his help and even implemented some crucial security fixes that I had overlooked when deploying the panel.
 > 
 > Definitely great service from shedux, really takes your project to the next level. 🫡
