@@ -111,7 +111,7 @@ Hi, I'm **Deniz**, a full stack developer and co-founder of TurkishPvP LLC. I ha
 [All reviews](https://shedux.dev/reviews)
 <!-- reviews:end -->
 
-## Your first order is free
+## Start an order
 
 Open a ticket, tell me what you need and we agree on scope and timeline before any work starts. Very large projects are reviewed case by case.
 
