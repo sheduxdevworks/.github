@@ -42,6 +42,11 @@ Hi, I'm **Deniz**, a full stack developer and co-founder of TurkishPvP LLC. I ha
 
 <!-- reviews:start -->
 ★★★★★
+> W work
+
+**J3zzy**, aspreadmc.net, Web development ([review](https://shedux.dev/reviews/19))
+
+★★★★★
 > great experience working with sheduxdev. communication was smooth, he was helpful throughout the process, and the final design turned out really nice. he was also kind enough to provide both the theme files and source code. really appreciate his work and would definitely recommend him!
 
 **k4zen**, TundraMC, Store themes ([review](https://shedux.dev/reviews/18))
